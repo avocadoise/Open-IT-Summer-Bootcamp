@@ -1,0 +1,56 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+   	"properties":{
+      "id": {
+        "type": "integer"},
+          
+        "title":{
+            "type": "string"},
+            
+        "authors":{
+            "type": "array"},
+              
+        "published_year":{
+            "type": "integer"},
+                
+        "available":{
+            "type": "boolean"},
+                  
+        "genres": {
+            "type": "array"},
+                    
+        "publisher": {
+            "type": "object",
+                      
+        "properties":{
+                      
+            "name": {
+            "type": "string"},
+                      
+            "city": {
+            "type": "string"}
+                      
+                }
+            }
+    }
+}
+
+{
+      "id": 1,
+       "title": "The Notebook",
+       "authors": ["linus","Ron", "Mike"],
+       "published_year": 2004,
+       "available" : true,
+       "genres" : ["romance", "fiction"],
+       "publisher" : {"name": "John",
+         			  "city":"lucena"},
+      "id": 2,
+       "title": "The Notebook",
+       "authors": ["linus","Ron", "Mike"],
+       "published_year": 2004,
+       "available" : true,
+       "genres" : ["romance", "fiction"],
+       "publisher" : {"name": "John",
+         			  "city":"lucena"}
+
+}

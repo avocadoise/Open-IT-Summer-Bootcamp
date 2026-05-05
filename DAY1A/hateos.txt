@@ -1,0 +1,37 @@
+GET /movies
+GET /movies/1
+
+POST /movies
+PUT /movies/1
+DELETE /movies/1
+GET /movies/1/reviews
+
+
+GET /movies?genre=action&watched=false&?sort=rating&order=desc&?page=&size=5
+
+The GET/movies/5 retrieves a specific resource while on the other hand, the GET/movies?id=5 filters and sort a specific collection. 
+Based on my understanding on class, both methods retrieve similar data but has a different process of retrieving it.
+
+"id": 1,
+"title": "the notebook",
+"available": "true",
+"genre": "Programming",
+"watched": "false",
+"_links": {
+    "director": {"href": "movies/1/director,
+                "method": "GET"},
+    "cast": {"href": "movies/1/cast,
+                "method": "GET"},
+    "reviews": {"href": "movies/1/reviews,
+                "method": "GET"}
+    "production": {"href": "movies/1/production,
+                "method": "GET"},
+    "ratings": {"href": "movies/1/ratings,
+                "method": "GET"}
+
+}
+
+
+Successful Creation returns 201
+Resrouce not found returns 404 not found
+Validation error returns 404 not found
